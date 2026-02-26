@@ -1,0 +1,181 @@
+*{margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body{
+    margin: 0;
+    /* background-color: #d9d1c4; */
+    background-image: url("https://yucca.co.za/wp-content/uploads/2025/09/yucca-packaging-homepage-intro-plastic-cups-for-iced-chilled-drinks-2.jpg");
+    background-size: cover;
+    color: #222;  
+    background-position: 50%; 
+}
+
+.header {
+    width: 100%;
+    /* background: #d9d1c4; */
+    border-bottom: 1px solid rgba(0,0,0,0.08);
+    padding: 20px 60px;
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand img {
+    width: 40px;
+    margin-left: 40px;
+}
+
+.brand-text {
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.1;
+}
+.navigation ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.navigation ul li a {
+    text-decoration: none;
+    color: #222;
+    font-size: 16px;
+    font-weight: 400;
+    transition: 0.3s ease;
+}
+
+.navigation ul li a:hover {
+    opacity: 0.6;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.credit {
+    font-size: 15px;
+    text-decoration: none;
+    color: #444;
+}
+.icon-btn {
+    width: 38px;
+    height: 38px;
+    border: 1px solid rgba(0,0,0,0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.icon-btn:hover {
+    background: rgba(0,0,0,0.05);
+}
+.header-section {
+    /* background: #d9d1c4; */
+    min-height: 100vh;
+}
+.hero-section {
+    padding: 80px 60px;
+}
+
+.hero-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.hero-left {
+    max-width: 55%;
+}
+
+.hero-left h1 {
+    font-size: 80px;
+    font-weight: 300;
+    line-height: 1.05;
+    letter-spacing: -2px;
+    margin-bottom: 60px;
+    margin-left: 60px;
+}
+.hero-cards {
+    display: flex;
+    gap: 30px;
+     margin-left: 60px;
+}
+
+.industry-card {
+    position: relative;
+    width: 260px;
+    height: 220px;
+    background: rgba(255,255,255,0.45);
+    backdrop-filter: blur(8px);
+    border-radius: 20px;
+    cursor: pointer;
+    overflow: hidden;
+    transition: all 0.4s ease;
+    padding: 25px;
+}
+
+
+.card-default {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    transition: all 0.4s ease;
+}
+
+
+.card-hover {
+    position: absolute;
+    bottom: 25px;
+    left: 25px;
+    right: 25px;
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.4s ease;
+}
+
+.card-hover h3 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.card-hover p {
+    font-size: 14px;
+    color: #444;
+    line-height: 1.4;
+}
+
+
+.industry-card:hover {
+    transform: translateY(-10px);
+    background: rgba(255,255,255,0.6);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+
+.industry-card:hover .card-default {
+    opacity: 0;
+    transform: translateY(-30px);
+}
+
+
+.industry-card:hover .card-hover {
+    opacity: 1;
+    transform: translateY(0);
+}
